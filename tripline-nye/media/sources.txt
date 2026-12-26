@@ -1,0 +1,23 @@
+pier.jpg https://navypier.org/wp-content/uploads/2023/03/Evening-at-the-Navy-Pier-Entrence-with-Fireworks-Behind.jpg
+lake-fireworks.jpg https://navypier.org/wp-content/uploads/2023/03/New-Years-Eve-Fireworks-at-Navy-Pier.jpg
+lake-fireworks2.jpg https://navypier.org/wp-content/uploads/2024/04/navy-pier-summer-fireworks-photo-1250x887.jpg
+tanta.webp https://images.squarespace-cdn.com/content/v1/5690797269a91a37897e9aa9/c763deac-0294-47b8-ae89-1bfdb1164ed2/SALON-INTERIOR.png
+tanta2.webp https://images.squarespace-cdn.com/content/v1/5690797269a91a37897e9aa9/f946c6f8-87a4-4121-9ba9-946701343e3f/cebiches-negro.jpg
+naia.jpg https://images.getbento.com/accounts/dbeccdb8e3a38097b2ae646ad28548b4/media/images/77100NAIA_OPENING_PARTY_2026_7.jpg
+naia-menu0.png + naia-menu1.png https://media-cdn.getbento.com/accounts/dbeccdb8e3a38097b2ae646ad28548b4/media/zimD6umxTpmrHuT61MLa_Naia_NYE_Menu_NOV26%20%284%29.pdf
+portofino.jpg https://storage.googleapis.com/pizzeriaportofino_bucket/wp-content/uploads/e7bb7d5f-pizzeria-portofino_new-years-eve-2023-2023.jpg
+miru.jpg https://storage.googleapis.com/mirurestaurant_bucket/wp-content/uploads/6b585b87-miru_new-years_8.jpg
+miru2.jpg https://storage.googleapis.com/mirurestaurant_bucket/wp-content/uploads/404b392a-img_0743.jpg
+offshore.jpg https://www.offshorerooftop.com/wp-content/uploads/2026/12/offshore-rooftop-winter-exterior.jpg
+offshore2.jpg https://www.offshorerooftop.com/wp-content/uploads/2026/12/offshore-rooftop-winter-bar.jpg
+bar-sol.jpg https://barsolnavypier.com/wp-content/uploads/2025/03/Drinks-Spread-1-scaled.jpg
+bar-sol2.png https://barsolnavypier.com/wp-content/uploads/2026/11/2027-Portrait-2-819x1024.png
+alston.jpg https://thealston.com/wp-content/uploads/2026/05/home-marquee-1-img.jpg
+alston2.jpg https://thealston.com/wp-content/uploads/2026/05/home-marquee-2-img.jpg
+alla-vita.jpeg https://cdn.prod.website-files.com/608c22a9a0bebf3476f71608/68e5750019ac73afd6b9e797_08_25_Alla_Vita_Interior_Main_Dining_Room_NP_159-p-1080.jpeg
+alla-vita2.jpeg https://cdn.prod.website-files.com/608c22a9a0bebf3476f71608/68e57500220b7e2fd60f2a0a_07_25_Alla_Vita_Food_Tortellini_Flatlay_NP_94-p-1080.jpeg
+lena-brava0.jpg https://www.lenabrava.com/wp-content/uploads/2023/05/room.jpg
+lena-brava7.jpg https://www.lenabrava.com/wp-content/uploads/2024/01/LB_Seafood.jpg
+tanta0.png https://www.tantachicago.com/s/TANTA-NYE-MENU.pdf
+alston-nye.svg https://thealston.com/menus/
+Other NYE highlight cards summarize the event descriptions in event-data.js and venue pages, including https://www.allavitachicago.com/.

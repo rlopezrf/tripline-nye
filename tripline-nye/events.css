@@ -1,0 +1,36 @@
+nav,.choices{display:flex;gap:8px}
+nav button{background:none;color:#62657a}
+nav [aria-pressed=true],#total{color:#563fc6;background:#ece8ff}
+#total{border-radius:6px;padding:3px 6px;font-size:12px}
+.filters{margin:26px 0 18px;gap:12px;flex-wrap:wrap}
+.filters p,#coverage{color:#656980;margin:6px 0}
+.choices select{width:auto;margin:0}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;padding-bottom:30px}
+article{background:white;border:1px solid #e4e3ef;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;max-width:600px}
+.art{width:100%;height:115px;stroke:none}
+.details{padding:20px;display:flex;flex-direction:column;flex:1;gap:10px}
+.tag{background:var(--bg);color:var(--ink);padding:5px 9px;border-radius:8px;font-size:12px;font-weight:600}
+.details h3{font-size:20px;margin:3px 0}
+.details p{line-height:1.5;color:#62677d;margin:0 0 8px}
+.details footer{margin-top:auto;gap:6px;flex-wrap:wrap}
+.details button{font-size:13px;padding:11px 13px}
+a{color:#5742be;text-underline-offset:3px}
+#entries{margin:18px 0 36px}
+#entries button{width:100%;text-align:left;justify-content:space-between;padding:16px;margin-bottom:5px;border:1px solid #e9e8f1;overflow-wrap:anywhere}
+#entries small{display:block;color:#656980;margin-top:5px}
+#entries b{white-space:nowrap;color:#5540bc}
+#sum{font-size:24px;color:#5540bc}
+@media(max-width:730px){header{height:auto;flex-wrap:wrap;padding:12px 0;gap:10px}nav{order:3;width:100%;justify-content:space-between;gap:0}nav button{padding:8px 5px;font-size:13px}.choices{flex-wrap:wrap}}
+article img{width:100%;height:115px;display:block;object-fit:cover}.art{display:block}button:disabled{opacity:.6;cursor:default}
+.hero{background:#eeebff url(chicago.svg) right center/65% 100% no-repeat;background-image:linear-gradient(90deg,#eeebff 0%,transparent 22%),url(chicago.svg)}@media(max-width:740px){.hero{background-size:100% 100%;background-image:linear-gradient(90deg,#eeebff 22%,#eeebffb8 68%,transparent),url(chicago.svg)}}#flightInfo{line-height:1.55;color:#5540bc}
+#repeatDays:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#repeatDays label{display:flex;align-items:center;gap:7px;padding:8px;background:#f5f4ff;border-radius:7px;cursor:pointer;font-size:13px}
+#repeatDays input{width:auto;margin:0;accent-color:#6046d7}
+#repeatNote{color:#5540bc;line-height:1.5}
+dialog{max-height:92dvh;overflow:auto}
+
+.choices{flex-wrap:wrap}
+#eventSearch{margin:0;width:clamp(215px,20vw,325px);flex:1 1 215px}
+#eventSearch:focus{outline:2px solid #7964db;outline-offset:1px}
+#resultCount:not(:empty){margin-bottom:14px;color:#625981;font-size:13px}
+@media(max-width:600px){#eventSearch{flex-basis:100%}.choices{width:100%}.choices select{flex:1;min-width:0}}
